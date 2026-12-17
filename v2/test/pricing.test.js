@@ -16,7 +16,7 @@ test('R2: a ticket with no kind is a regular ticket, and costs 90', () => {
 
 // R2 in SPEC.md: what a vip ticket costs. Write that price in place of ___ .
 test("R2: a vip ticket's price", () => {
-  assert.equal(checkout({ kind: 'vip' }, event).price, 90);
+  assert.equal(checkout({ kind: 'vip' }, event).price, 250);
 });
 
 // R3 in SPEC.md: an unknown kind is refused. This check is complete: nothing to fill in.
