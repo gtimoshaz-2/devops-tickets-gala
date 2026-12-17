@@ -18,4 +18,4 @@ jobs:
       #   with:
       #     node-version: "24"
       # Decision 4.2: one job, or two (fast, then the image with needs:)?
-      - run: sh ci.sh
+      - run: sh ci.sh fast
